@@ -73,10 +73,8 @@ export default async function Home() {
     telephone: "+1-702-500-1955",
     address: {
       "@type": "PostalAddress",
-      streetAddress: "9406 W Lake Mead Blvd, Suite 100",
       addressLocality: "Las Vegas",
       addressRegion: "NV",
-      postalCode: "89134",
     },
   };
 

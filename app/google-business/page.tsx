@@ -70,8 +70,8 @@ export default function GoogleBusinessPage() {
                     <div className="flex items-start gap-3">
                       <MapPin className="h-5 w-5 text-blue-400 mt-1 flex-shrink-0" />
                       <div>
-                        <p className="font-medium">{businessInfo.address.streetAddress}</p>
-                        <p>{businessInfo.address.addressLocality}, {businessInfo.address.addressRegion} {businessInfo.address.postalCode}</p>
+                        <p className="font-medium">Berkshire Hathaway HomeServices Nevada Properties</p>
+                        <p>License {businessInfo.license}</p>
                       </div>
                     </div>
                     <div className="flex items-center gap-3">
@@ -289,7 +289,7 @@ export default function GoogleBusinessPage() {
                 </Link>
               </div>
               <p className="text-slate-400 text-sm mt-6">
-                {businessInfo.address.streetAddress}, {businessInfo.address.addressLocality}, {businessInfo.address.addressRegion} {businessInfo.address.postalCode}
+                Berkshire Hathaway HomeServices Nevada Properties · License {businessInfo.license}
               </p>
             </div>
           </section>
