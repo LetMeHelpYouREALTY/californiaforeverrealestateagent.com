@@ -10,7 +10,7 @@ import { buildPageMetadata } from "@/lib/seo/metadata";
 
 export const metadata = buildPageMetadata({
   title: "Contact Dr. Jan Duffy | Bay Area to Las Vegas",
-  description: "Contact Dr. Jan Duffy. Schedule an appointment, get directions, or call (702) 500-1955. Las Vegas, Henderson, Summerlin real estate expert.",
+  description: "Contact Dr. Jan Duffy. Schedule an appointment or call (702) 500-1955. Las Vegas, Henderson, Summerlin real estate expert.",
   path: "/contact",
   keywords: ["contact real estate agent Las Vegas", "Berkshire Hathaway contact", "Dr. Jan Duffy phone", "Las Vegas realtor contact", "schedule real estate appointment"],
 });
@@ -154,7 +154,7 @@ export default function ContactPage() {
                   <h2 className="text-2xl font-bold mb-2">Schedule an Appointment</h2>
                   <p className="text-blue-100">
                     Book a time that works for you—phone consultation, property showing, 
-                    or in-person meeting at our office.
+                    or in-person meeting.
                   </p>
                 </div>
                 <CalendlyWidget height="600px" />
