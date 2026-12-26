@@ -107,7 +107,7 @@ const faqCategories = [
       },
       {
         q: "What kind of returns can I expect?",
-        a: "Returns vary by property type and location. Typical Las Vegas rental properties generate 5-8% cash-on-cash returns. Dr. Jan can analyze specific opportunities and provide realistic projections.",
+        a: "Returns vary by property type and location. Dr. Jan can analyze specific opportunities and provide realistic projections.",
       },
       {
         q: "Does Dr. Jan Duffy help with rental properties?",
@@ -228,7 +228,7 @@ export default function FAQPage() {
         </div>
 
         {/* Last Updated */}
-        <div className="text-center text-sm text-slate-500 mt-8">Last Updated: January 2026</div>
+        <div className="text-center text-sm text-slate-500 mt-8">Last Updated: December 26, 2026</div>
       </main>
       <RealScoutListings />
       <Footer />

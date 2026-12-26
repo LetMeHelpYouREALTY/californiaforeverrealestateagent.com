@@ -8,7 +8,7 @@ import { buildPageMetadata } from "@/lib/seo/metadata";
 
 export const metadata = buildPageMetadata({
   title: "The Ridges Luxury Homes for Bay Area Buyers",
-  description: "Find luxury homes in The Ridges with Dr. Jan Duffy, REALTOR®, who specializes in Summerlin's most exclusive guard-gated community. Median price $2.5M. Call (702) 500-1955.",
+  description: "Find luxury homes in The Ridges with Dr. Jan Duffy, REALTOR®, who specializes in Summerlin's most exclusive guard-gated community. Call (702) 500-1955.",
   path: "/neighborhoods/the-ridges",
   keywords: ["The Ridges Luxury Homes for Bay Area Buyers", "The Ridges homes for sale", "The Ridges Summerlin", "luxury homes Las Vegas", "guard gated Summerlin"],
 });
@@ -22,7 +22,7 @@ const faqSchema = {
       name: "What is the current median home price in The Ridges?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "As of January 2026, The Ridges median home price is $2.5 million. Properties range from $1.5 million for smaller homes to over $15 million for custom estates with Strip and Red Rock views.",
+        text: "In November 2026, 5 homes sold in The Ridges and 50 were listed for sale (Source: Rechat market data, November 2026, all residential). With so few sales each month, a monthly median is not reliable, so ask Dr. Jan for recent comparable sales. Properties range from about $1.5 million to over $15 million for custom estates with Strip and Red Rock views.",
       },
     },
     {
@@ -86,26 +86,19 @@ export default function TheRidgesPage() {
           {/* Market Stats */}
           <section className="mb-16 bg-slate-900 text-white rounded-2xl p-8 md:p-12 max-w-5xl mx-auto">
             <h2 className="text-2xl font-bold mb-8 text-center">
-              The Ridges Luxury Market | January 2026
+              The Ridges Luxury Market | November 2026
             </h2>
-            <div className="grid grid-cols-2 md:grid-cols-4 gap-6">
+            <div className="grid grid-cols-2 md:grid-cols-2 gap-6">
               <div className="text-center">
-                <div className="text-3xl font-bold text-blue-400 mb-1">$2.5M</div>
-                <div className="text-slate-300 text-sm">Median Home Price</div>
+                <div className="text-3xl font-bold text-blue-400 mb-1">5</div>
+                <div className="text-slate-300 text-sm">Homes Sold in November</div>
               </div>
               <div className="text-center">
-                <div className="text-3xl font-bold text-green-400 mb-1">67 Days</div>
-                <div className="text-slate-300 text-sm">Avg. Days on Market</div>
-              </div>
-              <div className="text-center">
-                <div className="text-3xl font-bold mb-1">42</div>
-                <div className="text-slate-300 text-sm">Active Listings</div>
-              </div>
-              <div className="text-center">
-                <div className="text-3xl font-bold text-green-400 mb-1">+8.2%</div>
-                <div className="text-slate-300 text-sm">YoY Appreciation</div>
+                <div className="text-3xl font-bold text-blue-400 mb-1">50</div>
+                <div className="text-slate-300 text-sm">Homes Listed for Sale</div>
               </div>
             </div>
+            <p className="text-center text-slate-400 text-xs mt-6">The Ridges, all residential · Source: Rechat market data, November 2026 · Too few sales for a reliable median; ask for recent comparable sales</p>
           </section>
 
           {/* Main Content */}
@@ -273,12 +266,7 @@ export default function TheRidgesPage() {
               </div>
 
               <p className="mt-8">
-                The current Ridges market shows <strong>42 active listings</strong> with homes averaging
-                <strong> 67 days on market</strong>—longer than the valley average, reflecting the careful
-                consideration luxury buyers give to properties at this level. The median price of
-                <strong> $2.5 million</strong> represents exceptional value compared to comparable
-                communities in California or Hawaii. Properties range from $1.5 million to over $15
-                million for the most spectacular custom estates.
+                In November 2026, The Ridges had 50 homes listed for sale and 5 homes sold (Source: Rechat market data, November 2026, all residential). Luxury buyers often take more time to decide at this level. Properties range from about $1.5 million to over $15 million for the most spectacular custom estates.
               </p>
               <p>
                 Working with <strong>Dr. Jan Duffy</strong> in The Ridges means working
@@ -316,9 +304,7 @@ export default function TheRidgesPage() {
                   What is the current median home price in The Ridges?
                 </h3>
                 <p className="text-slate-600">
-                  As of January 2026, The Ridges median home price is $2.5 million. Properties range from
-                  $1.5 million for smaller homes to over $15 million for custom estates with Strip and
-                  Red Rock views.
+                  In November 2026, 5 homes sold in The Ridges and 50 were listed for sale (Source: Rechat market data, November 2026, all residential). With so few sales each month, a monthly median is not reliable, so ask Dr. Jan for recent comparable sales. Properties range from about $1.5 million to over $15 million for custom estates with Strip and Red Rock views.
                 </p>
               </div>
               <div className="bg-white border border-slate-200 rounded-lg p-6">
@@ -372,7 +358,7 @@ export default function TheRidgesPage() {
             </a>
           </section>
         </div>
-        <div className="text-center text-sm text-slate-500 mt-8">Last Updated: January 2026</div>
+        <div className="text-center text-sm text-slate-500 mt-8">Last Updated: December 26, 2026</div>
       </main>
       <RealScoutListings />
       <Footer />
