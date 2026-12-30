@@ -168,10 +168,9 @@ export default function SummerlinPage() {
                     <h4 className="font-bold text-slate-900 text-lg">Nearby Public Schools</h4>
                   </div>
                   <p className="text-slate-600">
-                    Summerlin is home to some of Nevada's highest-performing schools. The community includes
-                    multiple Nearby public schools, advanced STEM programs, and excellent private school options
-                    like The Meadows School and Bishop Gorman High School. Families consistently choose
-                    Summerlin for its exceptional educational opportunities.
+                    Summerlin has multiple nearby public schools in the Clark County School District, plus
+                    private schools such as The Meadows School and Bishop Gorman High School. School
+                    assignments depend on the address, so check zoning with CCSD.
                   </p>
                 </div>
               </div>
@@ -180,8 +179,8 @@ export default function SummerlinPage() {
               <h3 className="text-2xl font-bold text-slate-900 mt-12 mb-6">Summerlin School Districts</h3>
               <div className="not-prose bg-white border border-slate-200 rounded-xl p-6">
                 <p className="text-slate-700 mb-4">
-                  Summerlin is served by the Clark County School District with some of Nevada's
-                  highest-rated public schools, plus excellent private options:
+                  Summerlin is served by the Clark County School District, plus private options
+                  (check zoning with CCSD for any address):
                 </p>
                 <div className="grid md:grid-cols-3 gap-4">
                   <div>

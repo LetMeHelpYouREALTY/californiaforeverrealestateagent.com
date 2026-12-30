@@ -134,8 +134,8 @@ export default function MountainsEdgePage() {
                 <strong>Dr. Jan Duffy</strong> serves Mountains
                 Edge buyers with the same commitment to excellence we bring to the valley's luxury
                 markets. Dr. Jan Duffy understands that value doesn't mean compromise—it means
-                finding the right home at the right price. For families priced out of Summerlin
-                or Henderson, Mountains Edge delivers comparable lifestyle at accessible prices.
+                finding the right home at the right price. Mountains Edge offers parks, trails and
+                newer homes in southwest Las Vegas.
               </p>
 
               {/* Community Highlights */}
@@ -284,20 +284,6 @@ export default function MountainsEdgePage() {
             </div>
           </section>
 
-          {/* Expert Quote */}
-          <section className="mb-16 max-w-4xl mx-auto">
-            <div className="bg-blue-50 border-l-4 border-blue-600 rounded-lg p-8">
-              <blockquote className="text-lg text-slate-700 italic mb-4">
-                "Mountains Edge is where I send buyers who want master-planned living without the
-                Summerlin price tag. The park is incredible, the homes are modern, and the value
-                is undeniable. As a local REALTOR®, I help clients see
-                that finding the right home isn't about spending the most—it's about spending wisely."
-              </blockquote>
-              <cite className="text-slate-900 font-semibold">
-                — Dr. Jan Duffy, REALTOR®
-              </cite>
-            </div>
-          </section>
 
           {/* FAQ Section */}
           <section className="mb-16 max-w-4xl mx-auto">

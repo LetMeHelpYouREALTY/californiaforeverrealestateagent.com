@@ -246,7 +246,7 @@ export default function SoleraAnthemPage() {
                   <Shield className="h-6 w-6 text-teal-600 mr-3 flex-shrink-0" />
                   <div>
                     <h3 className="font-bold text-slate-900 mb-2">
-                      Top Safety Rankings
+                      Public Crime Data
                     </h3>
                     <p className="text-slate-600 text-sm">
                       Henderson Police publish a 90-day crime map online within the
@@ -336,8 +336,7 @@ export default function SoleraAnthemPage() {
                     Guard-gated entry in Henderson
                   </strong>
                   <p className="text-slate-600 text-sm">
-                    Double layer of security: Henderson's safety record plus 24/7
-                    guard gate
+                    24/7 guard gate; Henderson Police publish a public crime map
                   </p>
                 </div>
               </div>

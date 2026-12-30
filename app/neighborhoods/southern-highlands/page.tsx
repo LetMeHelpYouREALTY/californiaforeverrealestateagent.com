@@ -135,7 +135,7 @@ export default function SouthernHighlandsPage() {
                 and sellers in Southern Highlands for over two decades. Dr. Jan Duffy understands the
                 community's various sections—from the guard-gated luxury estates surrounding the golf
                 course to the neighborhoods in the community's newer phases. Whether
-                you're seeking a golf course lot with Strip views or a spacious family home with top-rated
+                you're seeking a golf course lot with Strip views or a 4-bedroom home near Clark County
                 schools, Dr. Jan Duffy has the local expertise to guide your search.
               </p>
 
@@ -172,8 +172,8 @@ export default function SouthernHighlandsPage() {
               <h3 className="text-2xl font-bold text-slate-900 mt-12 mb-6">Southern Highlands School Districts</h3>
               <div className="not-prose bg-white border border-slate-200 rounded-xl p-6">
                 <p className="text-slate-700 mb-4">
-                  Southern Highlands is served by Clark County School District with some of southwest
-                  Las Vegas's highest-rated schools:
+                  Southern Highlands is served by Clark County School District schools (check zoning
+                  with CCSD for any address):
                 </p>
                 <div className="grid md:grid-cols-3 gap-4">
                   <div>
@@ -289,19 +289,6 @@ export default function SouthernHighlandsPage() {
             </div>
           </section>
 
-          {/* Expert Quote */}
-          <section className="mb-16 max-w-4xl mx-auto">
-            <div className="bg-blue-50 border-l-4 border-blue-600 rounded-lg p-8">
-              <blockquote className="text-lg text-slate-700 italic mb-4">
-                "Southern Highlands delivers luxury living at prices that often surprise buyers—especially
-                those relocating from California. You get championship golf, guard-gated security, mountain
-                views, and nearby public schools, all just 15 minutes from the Strip. As a local REALTOR®, I help clients see beyond the golf course to the community's full potential."
-              </blockquote>
-              <cite className="text-slate-900 font-semibold">
-                — Dr. Jan Duffy, REALTOR®
-              </cite>
-            </div>
-          </section>
 
           {/* FAQ Section */}
           <section className="mb-16 max-w-4xl mx-auto">
