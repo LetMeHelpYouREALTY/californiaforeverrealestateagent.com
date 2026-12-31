@@ -12,7 +12,6 @@ import {
   CheckCircle, 
   MapPin,
   Shield,
-  Star,
   Clock,
   ArrowRight,
 } from "lucide-react";
@@ -377,41 +376,21 @@ This means unmatched financial stability,
               What Clients Say About Dr. Jan Duffy
             </h2>
             <p className="text-slate-600 text-center max-w-3xl mx-auto mb-8">
-              With a 4.9★ rating from 51 Realtor.com reviews (December 2026) and hundreds of satisfied clients, Dr. Jan has built a 
+              With a 4.9★ rating from 51 Realtor.com reviews (December 2026), Dr. Jan has built a 
               reputation for excellence, integrity, and personalized service.
             </p>
-            <div className="grid md:grid-cols-2 gap-6">
-              <div className="bg-white border border-slate-200 rounded-lg p-6">
-                <div className="flex items-center mb-3">
-                  <Star className="h-5 w-5 text-yellow-400" />
-                  <Star className="h-5 w-5 text-yellow-400" />
-                  <Star className="h-5 w-5 text-yellow-400" />
-                  <Star className="h-5 w-5 text-yellow-400" />
-                  <Star className="h-5 w-5 text-yellow-400" />
-                </div>
-                <p className="text-slate-600 italic mb-3">
-                  "Dr. Jan made our California to Las Vegas relocation seamless. She understood 
-                  exactly what we were looking for and found us the perfect home in Summerlin. 
-                  Her knowledge of the market is exceptional."
-                </p>
-                <p className="text-slate-900 font-semibold">— Michael & Sarah T., Summerlin</p>
-              </div>
-              <div className="bg-white border border-slate-200 rounded-lg p-6">
-                <div className="flex items-center mb-3">
-                  <Star className="h-5 w-5 text-yellow-400" />
-                  <Star className="h-5 w-5 text-yellow-400" />
-                  <Star className="h-5 w-5 text-yellow-400" />
-                  <Star className="h-5 w-5 text-yellow-400" />
-                  <Star className="h-5 w-5 text-yellow-400" />
-                </div>
-                <p className="text-slate-600 italic mb-3">
-                  "As first-time home buyers, we were nervous about the process. Dr. Jan walked 
-                  us through every step, explained everything clearly, and helped us get a great 
-                  deal. Highly recommend!"
-                </p>
-                <p className="text-slate-900 font-semibold">— Jennifer & David K., Henderson</p>
-              </div>
-            </div>
+            <p className="text-center text-slate-700">
+              Read Dr. Jan&apos;s client reviews on{" "}
+              <a
+                href="https://www.realtor.com/realestateagents/63340593275bf055fedf5ff1"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="font-semibold text-blue-600 underline hover:text-blue-700"
+              >
+                Realtor.com
+              </a>{" "}
+              (4.9 from 51 reviews, December 2026).
+            </p>
           </section>
 
           {/* CTA */}
